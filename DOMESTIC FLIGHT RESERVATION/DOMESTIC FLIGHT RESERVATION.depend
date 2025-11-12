@@ -1,0 +1,8 @@
+# depslib dependency file v1.0
+1713125630 source:c:\programming practice c++\cpp practice\domestic flight reservation\main.cpp
+	<iostream>
+	<fstream>
+	<string.h>
+	<cstdlib>
+	<ctime>
+
